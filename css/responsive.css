@@ -155,13 +155,30 @@
     font-size: clamp(1.95rem, 9vw, 2.85rem);
   }
 
+  .hero-description {
+    margin-bottom: 24px;
+  }
+
   .hero-actions {
-    flex-direction: column;
-    align-items: stretch;
+    display: grid;
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 10px;
+    margin-bottom: 24px;
   }
 
   .hero-actions .btn {
     width: 100%;
+    padding: 12px 12px;
+    font-size: 0.88rem;
+  }
+
+  .hero-actions .btn--primary {
+    grid-column: 1 / -1;
+  }
+
+  .hero-actions .btn--ghost {
+    background-color: var(--white);
+    border-color: var(--border);
   }
 
   .floating-marker {
